@@ -1,0 +1,10 @@
+# Exclude all tool binaries and shortcuts in the files folder
+files/
+
+# Common Windows junk
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs
+*.log
